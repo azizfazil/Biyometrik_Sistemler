@@ -10,5 +10,3 @@ Bu proje bir biyometrik sistemin performansını değerlendirmek için hazırlan
 ## Kullanım
 1. `Features.npy` dosyasını aynı klasöre koyun.
 2. `biometric_analysis.py` dosyasını çalıştırın:
-   bash
-   python biometric_analysis.py
